@@ -1,13 +1,13 @@
 {% set name = "wrighttools" %}
-{% set version = "3.6.4" %}
-{% set sha256 = "9df8250019d6c4ce8ec464b03204131ba407291e34594390340583ab1e6a400c" %}
+{% set version = "3.6.5" %}
+{% set sha256 = "cd63b01870ee292518763a52ab405a609de777ec61121569672dd7d5234b02ca" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/wrighttools-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/wrighttools-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
